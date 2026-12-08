@@ -44,16 +44,6 @@
       <pos x="700" y="660"/>
     </visualElement>
     <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>SET</string>
-        </entry>
-      </elementAttributes>
-      <pos x="640" y="20"/>
-    </visualElement>
-    <visualElement>
       <elementName>Splitter</elementName>
       <elementAttributes>
         <entry>
@@ -90,6 +80,16 @@
         </entry>
       </elementAttributes>
       <pos x="480" y="80"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Clock</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>SET</string>
+        </entry>
+      </elementAttributes>
+      <pos x="620" y="20"/>
     </visualElement>
     <visualElement>
       <elementName>In</elementName>
@@ -210,6 +210,10 @@
     <wire>
       <p1 x="760" y="660"/>
       <p2 x="880" y="660"/>
+    </wire>
+    <wire>
+      <p1 x="620" y="20"/>
+      <p2 x="640" y="20"/>
     </wire>
     <wire>
       <p1 x="680" y="600"/>
