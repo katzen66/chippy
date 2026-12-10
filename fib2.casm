@@ -1,0 +1,12 @@
+;; fib.casm translated to the second assembler's syntax:
+;; MVI takes a hexadecimal immediate, and ADD uses the accumulator.
+MVI B 01
+MVI B 02
+
+ADD B
+ADD C
+
+MOV B C
+MOV A B
+MVI A 00
+MVI C 05
